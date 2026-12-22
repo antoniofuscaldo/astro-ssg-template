@@ -43,8 +43,15 @@
   "cSpell.words": [
     "activedescendant",
     "antoniofuscaldo",
+    "autocompletamento",
+    "dall’audit",
+    "dall'hook",
     "Deduplicata",
+    "deduplicazioni",
+    "EDITMSG",
+    "Embla",
     "esbuild",
+    "frontmatter",
     "Fubit",
     "Fuscaldo",
     "Gitflow",
@@ -52,12 +59,18 @@
     "HSTS",
     "lintstagedrc",
     "minimatch",
+    "noarchive",
+    "nocache",
     "nonconstructor",
     "nonoctal",
     "proptypes",
+    "reinstallazione",
     "shadcn",
     "spinbutton",
     "treegrid",
-    "unrs"
+    "tsrs",
+    "unrs",
+    "versiona",
+    "versionata"
   ]
 }
