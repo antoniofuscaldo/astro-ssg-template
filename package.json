@@ -13,7 +13,7 @@
   "bugs": {
     "url": "https://github.com/fubit-dev/astro-ssg-template/issues"
   },
-  "license": "UNLICENSED",
+  "license": "Apache-2.0",
   "author": {
     "name": "Antonio Fuscaldo",
     "email": "antoniofuscaldo.dev@gmail.com",
