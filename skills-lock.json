@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "migrate-oxfmt": {
+      "commit": "ee49547250b98ce29eea9a580387ae2e2b139601",
+      "computedHash": "1de6c1c5a1180c557fd03c95819d72b9459256dfa60a839b32b5b24d6daa78cf",
+      "skillPath": ".agents/skills/migrate-oxfmt/SKILL.md",
+      "source": "oxc-project/oxc",
+      "sourceType": "github"
+    },
+    "migrate-oxlint": {
+      "commit": "ee49547250b98ce29eea9a580387ae2e2b139601",
+      "computedHash": "bb1371a15f1248a9a929cc4f5277a7dd5347d1e0ddb7fcbd7338176f268728f6",
+      "skillPath": ".agents/skills/migrate-oxlint/SKILL.md",
+      "source": "oxc-project/oxc",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

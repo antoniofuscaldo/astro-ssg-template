@@ -1,0 +1,11 @@
+// https://github.com/DavidAnson/markdownlint-cli2
+{
+  "config": {
+    "default": true,
+    // Allow long lines – Oxfmt handles Markdown formatting
+    "MD013": false,
+    // Allow duplicate headings in different sections (Keep a Changelog)
+    "MD024": { "siblings_only": true }
+  },
+  "ignores": [".agents/", "node_modules/", "dist/"]
+}

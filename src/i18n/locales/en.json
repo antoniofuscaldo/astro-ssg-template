@@ -1,0 +1,17 @@
+{
+  "$schema": "./schema.json",
+  "site": {
+    "title": "Astro SSG Template",
+    "description": "Template for building static sites with Astro",
+    "socialImageAlt": "Astro logo used by this template"
+  },
+  "index": {
+    "heading": "Astro SSG Template"
+  },
+  "error404": {
+    "title": "Page not found",
+    "heading": "404",
+    "description": "The page you are looking for does not exist.",
+    "backHome": "Back to home"
+  }
+}

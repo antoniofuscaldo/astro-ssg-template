@@ -1,0 +1,19 @@
+{
+  "extends": [
+    "stylelint-config-html/astro",
+    "stylelint-config-standard",
+    "stylelint-config-tailwindcss"
+  ],
+  "rules": {
+    "alpha-value-notation": "number",
+    "at-rule-prelude-no-invalid": [
+      true,
+      {
+        "ignoreAtRules": ["apply"]
+      }
+    ],
+    "hue-degree-notation": "number",
+    "lightness-notation": "number",
+    "value-keyword-case": null
+  }
+}

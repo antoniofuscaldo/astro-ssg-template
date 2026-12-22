@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "site": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "socialImageAlt": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": ["title", "description", "socialImageAlt"],
+      "additionalProperties": false
+    },
+    "index": {
+      "type": "object",
+      "properties": {
+        "heading": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": ["heading"],
+      "additionalProperties": false
+    },
+    "error404": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "heading": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "backHome": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": ["title", "heading", "description", "backHome"],
+      "additionalProperties": false
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "required": ["site", "index", "error404", "$schema"],
+  "additionalProperties": false,
+  "title": "File di traduzione i18n",
+  "description": "Schema generato automaticamente da src/i18n/schema.ts. Non modificare manualmente."
+}

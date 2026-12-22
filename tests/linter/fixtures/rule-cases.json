@@ -1,0 +1,91 @@
+{
+  "eslint": [
+    {
+      "name": "Astro rejects unsafe HTML directives",
+      "extension": ".astro",
+      "source": "---\nconst html = '<b>unsafe</b>';\n---\n<html lang=\"en\"><head><title>Fixture</title></head><body><div set:html={html} /></body></html>\n",
+      "expected": ["astro/no-set-html"]
+    },
+    {
+      "name": "valid Astro template passes",
+      "extension": ".astro",
+      "source": "---\nconst label = 'Astro';\n---\n<html lang=\"en\"><head><title>Fixture</title></head><body><div>{label}</div></body></html>\n",
+      "expected": []
+    }
+  ],
+  "oxlint": [
+    {
+      "name": "import sorting keeps builtin imports alphabetized",
+      "extension": ".mjs",
+      "source": "import path from 'node:path';\nimport fs from 'node:fs';\n\nconsole.log(path, fs);\n",
+      "expected": ["imports/order"]
+    },
+    {
+      "name": "no-var rejects var declarations",
+      "extension": ".js",
+      "source": "var value = 1;\nconsole.log(value);\n",
+      "expected": ["javascript/no-var"]
+    },
+    {
+      "name": "typed lint rejects unhandled promises",
+      "extension": ".ts",
+      "source": "export function run(): void {\n  Promise.resolve();\n}\n",
+      "expected": ["typescript/no-floating-promises"]
+    },
+    {
+      "name": "React accessibility requires image alternatives",
+      "extension": ".tsx",
+      "source": "export function Image() {\n  return <img src=\"/image.png\" />;\n}\n",
+      "expected": ["jsx/alt-text"]
+    },
+    {
+      "name": "React Hooks rejects conditional hook calls",
+      "extension": ".tsx",
+      "source": "import { useState } from 'react';\n\nexport function Example({ ready }: { ready: boolean }) {\n  if (ready) {\n    const [count] = useState(0);\n    return <span>{count}</span>;\n  }\n  return null;\n}\n",
+      "expected": ["react/hooks-of-rules"]
+    },
+    {
+      "name": "valid typed React component passes",
+      "extension": ".tsx",
+      "source": "export function Label() {\n  return <span>Label</span>;\n}\n",
+      "expected": []
+    }
+  ],
+  "stylelint": [
+    {
+      "name": "unknown CSS values are rejected",
+      "extension": ".css",
+      "source": "a {\n  color: #12;\n}\n",
+      "expected": ["stylelint/invalid-property-value"]
+    },
+    {
+      "name": "valid CSS passes",
+      "extension": ".css",
+      "source": ".brand-color {\n  color: #fff;\n}\n",
+      "expected": []
+    },
+    {
+      "name": "valid styles in Astro pass",
+      "extension": ".astro",
+      "source": "<div><style>.brand-color {\n  color: #fff;\n}</style></div>\n",
+      "expected": []
+    }
+  ],
+  "markdownlint": [
+    {
+      "name": "fenced code blocks require a language",
+      "source": "# Example\n\n~~~\ncode\n~~~\n",
+      "expected": ["markdown/fenced-code-language"]
+    },
+    {
+      "name": "configured long lines remain allowed",
+      "source": "# Example\n\nThis paragraph contains more than eighty characters and remains valid because the project delegates Markdown formatting to Oxfmt.\n",
+      "expected": []
+    },
+    {
+      "name": "repeated headings in different sections remain allowed",
+      "source": "# Example\n\n## First section\n\n### Details\n\n## Second section\n\n### Details\n",
+      "expected": []
+    }
+  ]
+}

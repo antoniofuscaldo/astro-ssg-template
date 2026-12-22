@@ -1,0 +1,26 @@
+---
+import SocialImage from '@/assets/astro-icon-light-gradient.png';
+import { defaultLocale, locales, t } from '@/i18n';
+import Layout from '@/layouts/Layout.astro';
+
+import type { Locale } from '@/i18n';
+import type { GetStaticPaths } from 'astro';
+
+export const getStaticPaths = (() => {
+  return locales
+    .filter((l) => l !== defaultLocale)
+    .map((locale) => ({ params: { locale } }));
+}) satisfies GetStaticPaths;
+
+const { locale } = Astro.params as { locale: Locale };
+---
+
+<Layout
+  description={t(locale, 'site.description')}
+  ogImage={SocialImage}
+  ogImageAlt={t(locale, 'site.socialImageAlt')}
+  path=""
+  twitterCard="summary"
+>
+  <h1 class="text-center">{t(locale, 'site.title')}</h1>
+</Layout>

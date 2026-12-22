@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "engines": {
+    "eslint": "active",
+    "oxlint": "active",
+    "stylelint": "active",
+    "markdownlint": "active"
+  },
+  "rules": {
+    "javascript/no-var": {
+      "oxlint": "eslint(no-var)"
+    },
+    "typescript/no-floating-promises": {
+      "oxlint": "typescript(no-floating-promises)"
+    },
+    "react/hooks-of-rules": {
+      "oxlint": "react-hooks(rules-of-hooks)"
+    },
+    "jsx/alt-text": {
+      "oxlint": "jsx-a11y(alt-text)"
+    },
+    "imports/order": {
+      "oxlint": "import-x-js(order)"
+    },
+    "astro/no-set-html": {
+      "eslint": "astro/no-set-html-directive"
+    },
+    "stylelint/invalid-property-value": {
+      "stylelint": "declaration-property-value-no-unknown"
+    },
+    "markdown/fenced-code-language": {
+      "markdownlint": "MD040"
+    },
+    "markdown/line-length": {
+      "markdownlint": "MD013"
+    }
+  }
+}

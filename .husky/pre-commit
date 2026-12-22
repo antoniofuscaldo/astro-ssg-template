@@ -1,0 +1,2 @@
+pnpm run check || { echo "Commit bloccato: errori di TypeScript rilevati da astro check."; exit 1; }
+pnpm exec lint-staged || { echo "Commit bloccato: errori di lint-staged (ESLint, Stylelint o formattazione)."; exit 1; }

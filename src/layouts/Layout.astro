@@ -1,0 +1,221 @@
+---
+import { SEO } from 'astro-seo';
+
+import { defaultLocale, getLocalizedPath, isLocale, locales, t } from '@/i18n';
+import '@/styles/global.css';
+import {
+  escapeTitle,
+  getOpenGraphLocale,
+  getSocialMetadata,
+} from '@/utils/seo';
+import { getPagePath, isIndexablePath } from '@/utils/seo-paths';
+
+import type { Locale } from '@/i18n';
+import type { PageSeo } from '@/utils/seo';
+
+interface Props extends PageSeo {
+  path?: string;
+}
+
+const rawLocale = Astro.currentLocale ?? defaultLocale;
+if (!isLocale(rawLocale)) {
+  throw new Error(
+    `Locale non valida: "${rawLocale}". Valori attesi: ${locales.join(', ')}`,
+  );
+}
+const currentLocale: Locale = rawLocale;
+
+const {
+  path,
+  ogImage,
+  ogImageAlt,
+  ogImageWidth,
+  ogImageHeight,
+  ogImageType,
+  ogTitle,
+  ogDescription,
+  ogType,
+  twitterCard,
+  languageAlternates: requestedLanguageAlternates,
+  openGraph: requestedOpenGraph,
+  twitter: requestedTwitter,
+  ...seoProps
+} = Astro.props;
+
+const siteTitle = t(currentLocale, 'site.title');
+
+const currentPath = getPagePath(path ?? Astro.url.pathname);
+const localePrefix = `/${currentLocale}/`;
+const pagePath =
+  path === undefined &&
+  currentLocale !== defaultLocale &&
+  currentPath.startsWith(localePrefix)
+    ? getPagePath(currentPath.slice(currentLocale.length + 1))
+    : currentPath;
+const localizedPath =
+  path === undefined ? currentPath : getLocalizedPath(pagePath, currentLocale);
+const excludeFromIndex =
+  seoProps.noindex === true || !isIndexablePath(pagePath);
+const defaultCanonical = Astro.site ? new URL(localizedPath, Astro.site) : null;
+const canonical =
+  seoProps.canonical === undefined
+    ? defaultCanonical &&
+      seoProps.removeTrailingSlashForRoot &&
+      pagePath === '/'
+      ? `${defaultCanonical.origin}${defaultCanonical.pathname.replace(/\/$/u, '')}`
+      : defaultCanonical
+    : seoProps.canonical === null
+      ? null
+      : new URL(seoProps.canonical, Astro.site ?? Astro.url);
+const canonicalForMetadata =
+  canonical === null
+    ? defaultCanonical
+    : new URL(canonical, Astro.site ?? Astro.url);
+const canonicalHref =
+  typeof canonical === 'string'
+    ? canonical
+    : (canonical?.href ?? defaultCanonical?.href);
+const pageTitle = seoProps.title?.trim() ?? '';
+const pageDescription = seoProps.description?.trim() ?? '';
+const titleTemplate = seoProps.titleTemplate ?? `%s — ${siteTitle}`;
+const titleDefault = seoProps.titleDefault ?? siteTitle;
+const homeLanguageAlternates =
+  pagePath === '/' && Astro.site
+    ? [
+        ...locales.map((locale) => ({
+          href: new URL(getLocalizedPath('/', locale), Astro.site).href,
+          hrefLang: locale,
+        })),
+        {
+          href: new URL(getLocalizedPath('/', defaultLocale), Astro.site).href,
+          hrefLang: 'x-default',
+        },
+      ]
+    : undefined;
+const languageAlternates = excludeFromIndex
+  ? undefined
+  : (requestedLanguageAlternates ?? homeLanguageAlternates);
+const localizedAlternates = (languageAlternates ?? [])
+  .map(({ hrefLang }) => hrefLang)
+  .filter(isLocale)
+  .filter((locale) => locale !== currentLocale);
+const socialProps = {
+  ...seoProps,
+  ...(ogImage ? { ogImage } : {}),
+  ...(ogImageAlt ? { ogImageAlt } : {}),
+  ...(ogImageWidth !== undefined ? { ogImageWidth } : {}),
+  ...(ogImageHeight !== undefined ? { ogImageHeight } : {}),
+  ...(ogImageType ? { ogImageType } : {}),
+  ...(ogTitle ? { ogTitle } : {}),
+  ...(ogDescription ? { ogDescription } : {}),
+  ...(ogType ? { ogType } : {}),
+  ...(twitterCard ? { twitterCard } : {}),
+};
+const social =
+  canonicalForMetadata && canonicalHref && !excludeFromIndex
+    ? getSocialMetadata(
+        socialProps,
+        canonicalForMetadata,
+        canonicalHref,
+        siteTitle,
+        currentLocale,
+        localizedAlternates,
+      )
+    : {};
+const openGraph = requestedOpenGraph
+  ? {
+      ...requestedOpenGraph,
+      basic: {
+        ...requestedOpenGraph.basic,
+        ...(requestedOpenGraph.basic.url === undefined && canonicalForMetadata
+          ? { url: canonicalHref ?? canonicalForMetadata }
+          : {}),
+      },
+      optional: {
+        locale: getOpenGraphLocale(currentLocale),
+        siteName: siteTitle,
+        ...(localizedAlternates.length > 0
+          ? {
+              localeAlternate: localizedAlternates.map(getOpenGraphLocale),
+            }
+          : {}),
+        ...requestedOpenGraph.optional,
+      },
+    }
+  : social.openGraph;
+const twitter = requestedTwitter ?? social.twitter;
+const extendLinks = seoProps.extend?.link ?? [];
+const extend = {
+  ...seoProps.extend,
+  link: extendLinks.some((link) => link.rel === 'sitemap')
+    ? extendLinks
+    : [{ rel: 'sitemap', href: '/sitemap-index.xml' }, ...extendLinks],
+};
+
+if (!excludeFromIndex) {
+  const missing = [
+    ...(!Astro.site ? ['Astro.site'] : []),
+    ...(pagePath !== '/' && !pageTitle ? ['title'] : []),
+    ...(!pageDescription ? ['description'] : []),
+    ...(!openGraph ? ['ogImage oppure openGraph'] : []),
+    ...(!openGraph?.image?.alt?.trim()
+      ? ['ogImageAlt oppure openGraph.image.alt']
+      : []),
+  ];
+  if (missing.length > 0) {
+    throw new Error(
+      `[SEO ${pagePath}] Dati mancanti o non validi: ${missing.join(', ')}. Compila le props del Layout nella pagina.`,
+    );
+  }
+}
+---
+
+<!doctype html>
+<html lang={currentLocale}>
+  <head>
+    <SEO
+      {...seoProps}
+      {...(openGraph ? { openGraph } : {})}
+      {...(twitter ? { twitter } : {})}
+      canonical={excludeFromIndex ? null : canonical}
+      charset={seoProps.charset ?? 'UTF-8'}
+      description={pageDescription}
+      extend={extend}
+      title={pageTitle ? escapeTitle(pageTitle) : ''}
+      {...(languageAlternates ? { languageAlternates } : {})}
+      noindex={excludeFromIndex || import.meta.env.DEV}
+      robotsExtras={
+        seoProps.robotsExtras ??
+        (excludeFromIndex ? '' : 'max-image-preview:large')
+      }
+      titleDefault={escapeTitle(titleDefault)}
+      titleTemplate={escapeTitle(titleTemplate)}
+    />
+
+    <meta
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+      name="viewport"
+    />
+    <link
+      href="/favicon/favicon-96x96.png"
+      rel="icon"
+      sizes="96x96"
+      type="image/png"
+    />
+    <link href="/favicon/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="/favicon/favicon.ico" rel="shortcut icon" />
+    <link
+      href="/favicon/apple-touch-icon.png"
+      rel="apple-touch-icon"
+      sizes="180x180"
+    />
+    <meta content={siteTitle} name="apple-mobile-web-app-title" />
+    <link href="/favicon/site.webmanifest" rel="manifest" />
+    <meta content={Astro.generator} name="generator" />
+  </head>
+  <body>
+    <main id="contenuto-principale" tabindex="-1">
+      <slot />
+    </main>
+  </body>
+</html>
