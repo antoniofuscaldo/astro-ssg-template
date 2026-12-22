@@ -22,5 +22,6 @@ const { locale } = Astro.params as { locale: Locale };
   path=""
   twitterCard="summary"
 >
-  <h1 class="text-center">{t(locale, 'site.title')}</h1>
+  <h1 class="text-center text-4xl">{t(locale, 'site.title')}</h1>
+  <p class="text-center text-2xl">{t(locale, 'site.description')}</p>
 </Layout>
