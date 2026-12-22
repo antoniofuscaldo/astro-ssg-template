@@ -1,12 +1,21 @@
 {
   "recommendations": [
+    "andreabbondanza.ignoregit",
+    "ardisaurus.gitflow-actions-sidebar",
+    "arturock.gitstash",
     "astro-build.astro-vscode",
     "bradlc.vscode-tailwindcss",
     "DavidAnson.vscode-markdownlint",
     "dbaeumer.vscode-eslint",
+    "dbaeumer.vscode-eslint",
     "EditorConfig.EditorConfig",
+    "editorconfig.editorconfig",
+    "joshbolduc.commitlint",
+    "mhutchie.git-graph",
     "oxc.oxc-vscode",
+    "sleistner.vscode-fileutils",
     "stylelint.vscode-stylelint",
+    "vivaxy.vscode-conventional-commits",
     "VoidZero.vite-plus-extension-pack"
   ],
   "unwantedRecommendations": []
