@@ -85,12 +85,6 @@ Avvia il server di sviluppo
     pnpm run dev
 ```
 
-La toolchain locale Vite+ fornisce lint, formattazione e test con `vp`. Per
-Astro, `pnpm run dev` e `pnpm run build` restano i comandi applicativi:
-`vp dev` e `vp build` avviano/buildano un'app Vite e non sostituiscono Astro.
-Per eseguire gli script di progetto tramite Vite+ usare `pnpm exec vp run dev`
-o `pnpm exec vp run build`.
-
 ---
 
 ## Test e controlli dei linter
