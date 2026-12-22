@@ -7,7 +7,7 @@
 
 ## CONTRIBUTING
 
-**Effective Date:** 2026-06-01  
+**Effective Date:** 2027-01-01  
 **Primary language:** English  
 **Organization:** fubit-dev
 
@@ -223,13 +223,13 @@ reproducible validation and add meaningful automated tests when appropriate.
 ---
 
 **Version:** 1.0  
-**Effective Date:** 2026-06-01
+**Effective Date:** 2027-01-01
 
 ---
 
 ## CONTRIBUZIONE
 
-**Data di entrata in vigore:** 01/06/2026  
+**Data di entrata in vigore:** 01/01/2027  
 **Lingua principale:** inglese  
 **Organizzazione:** fubit-dev
 
@@ -446,6 +446,6 @@ test automatici significativi quando opportuno.
 ---
 
 **Versione:** 1.0  
-**Data di entrata in vigore:** 01/06/2026
+**Data di entrata in vigore:** 01/01/2027
 
 ---
