@@ -13,6 +13,12 @@ type ExtendedMeta = Partial<HTMLMetaElement> & {
 
 export interface PageSeo {
   title?: string;
+  pageType?:
+    | 'WebPage'
+    | 'AboutPage'
+    | 'CollectionPage'
+    | 'ContactPage'
+    | 'ItemPage';
   titleTemplate?: string;
   titleDefault?: string;
   description?: string;

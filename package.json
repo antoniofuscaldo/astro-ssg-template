@@ -119,6 +119,7 @@
     "tw-animate-css": "^1.5.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.76.0",
+    "vite": "catalog:",
     "vite-plus": "catalog:",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
