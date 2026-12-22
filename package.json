@@ -3,33 +3,33 @@
   "version": "3.1.0",
   "private": true,
   "description": "Template per la creazione di siti statici con Astro",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=26.15.1 <27.0.0",
+    "pnpm": ">=11.0.0"
+  },
+  "packageManager": "pnpm@12.30.1+sha512.d097715d3b7b03933428fe0674dbcebd8feba73d08a05d9e0280138846b4aefecf56d8bf809fca0cd7e7362f28e16cb5fdd5fcd9effd5b44269da9895d4ac7a9",
+  "author": {
+    "name": "Antonio Fuscaldo",
+    "email": "antoniofuscaldo.dev@gmail.com",
+    "url": "https://github.com/antoniofuscaldo"
+  },
+  "contributors": [],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/antoniofuscaldo/astro-ssg-template"
+  },
+  "homepage": "https://github.com/antoniofuscaldo/astro-ssg-template",
+  "bugs": {
+    "url": "https://github.com/antoniofuscaldo/astro-ssg-template/issues"
+  },
   "keywords": [
     "astro",
     "ssg",
     "tailwindcss",
     "template"
   ],
-  "homepage": "https://github.com/antoniofuscaldo/astro-ssg-template",
-  "bugs": {
-    "url": "https://github.com/antoniofuscaldo/astro-ssg-template/issues"
-  },
-  "license": "Apache-2.0",
-  "author": {
-    "name": "Antonio Fuscaldo",
-    "email": "antoniofuscaldo.dev@gmail.com",
-    "url": "https://github.com/antoniofuscaldo"
-  },
-  "contributors": [
-    {
-      "name": "Antonio Fuscaldo",
-      "email": "antoniofuscaldo.dev@gmail.com"
-    }
-  ],
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/antoniofuscaldo/astro-ssg-template"
-  },
-  "type": "module",
   "scripts": {
     "astro": "astro",
     "build": "astro build && pnpm run test:build",
@@ -123,10 +123,5 @@
     "vite-plus": "catalog:",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
-  },
-  "engines": {
-    "node": ">=26.15.1 <27.0.0",
-    "pnpm": ">=11.0.0"
-  },
-  "packageManager": "pnpm@12.30.1+sha512.d097715d3b7b03933428fe0674dbcebd8feba73d08a05d9e0280138846b4aefecf56d8bf809fca0cd7e7362f28e16cb5fdd5fcd9effd5b44269da9895d4ac7a9"
+  }
 }
