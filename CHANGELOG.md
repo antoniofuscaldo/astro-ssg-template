@@ -7,6 +7,11 @@ e il progetto aderisce al [Semantic Versioning](https://semver.org/lang/it/).
 
 ## [Unreleased]
 
+### Added
+
+- Aggiornata la lista delle estensioni VS Code raccomandate per Astro, Tailwind,
+  Oxc, ESLint, Stylelint, Markdownlint ed EditorConfig.
+
 ## [3.1.0] - 2026-12-22
 
 ### Changed

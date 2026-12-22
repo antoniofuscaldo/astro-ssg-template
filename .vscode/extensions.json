@@ -1,10 +1,13 @@
 {
   "recommendations": [
     "astro-build.astro-vscode",
-    "dbaeumer.vscode-eslint",
-    "VoidZero.vite-plus-extension-pack",
     "bradlc.vscode-tailwindcss",
-    "stylelint.vscode-stylelint"
+    "DavidAnson.vscode-markdownlint",
+    "dbaeumer.vscode-eslint",
+    "EditorConfig.EditorConfig",
+    "oxc.oxc-vscode",
+    "stylelint.vscode-stylelint",
+    "VoidZero.vite-plus-extension-pack"
   ],
   "unwantedRecommendations": []
 }
