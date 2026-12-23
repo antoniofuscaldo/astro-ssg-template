@@ -79,7 +79,7 @@
 
 ### How to report
 
-- Send a private email to the designated reporting address: **<fubit-dev@protonmail.com>**.
+- Send a private email to the designated reporting address: **<antoniofuscaldo.dev@gmail.com>**.
 - Include a clear description of the incident, relevant dates, involved parties, and any supporting evidence.
 
 ### Anonymity and confidentiality
@@ -158,7 +158,7 @@
 
 ### Primary contact
 
-- Email: **<fubit-dev@protonmail.com>**
+- Email: **<antoniofuscaldo.dev@gmail.com>**
 
 ### Responsible group
 
@@ -168,7 +168,7 @@
 
 ## Effective Date and Version
 
-**Effective Date:** 2026-06-01  
+**Effective Date:** 2026-12-23  
 **Version:** 1.0
 
 ---
@@ -249,7 +249,7 @@
 
 ### Come effettuare una segnalazione
 
-- Inviare un'e-mail privata all'indirizzo dedicato alle segnalazioni: **<fubit-dev@protonmail.com>**.
+- Inviare un'e-mail privata all'indirizzo dedicato alle segnalazioni: **<antoniofuscaldo.dev@gmail.com>**.
 - Includere una descrizione chiara dell'incidente, le date rilevanti, le parti coinvolte ed eventuali prove a sostegno.
 
 ### Anonimato e riservatezza
@@ -328,7 +328,7 @@
 
 ### Contatto principale
 
-- E-mail: **<fubit-dev@protonmail.com>**
+- E-mail: **<antoniofuscaldo.dev@gmail.com>**
 
 ### Gruppo responsabile
 
@@ -338,7 +338,7 @@
 
 ## Data di entrata in vigore e versione
 
-**Data di entrata in vigore:** 01/01/2027  
+**Data di entrata in vigore:** 23/12/2026
 **Versione:** 1.0
 
 ---

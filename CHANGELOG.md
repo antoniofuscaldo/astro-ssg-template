@@ -7,6 +7,12 @@ e il progetto aderisce al [Semantic Versioning](https://semver.org/lang/it/).
 
 ## [Unreleased]
 
+## [3.2.0] - 2026-12-23
+
+### Changed
+
+- Aggiornato [License](./LICENSE) a MIT.
+
 ### Added
 
 - Aggiornata la lista delle estensioni VS Code raccomandate per Astro, Tailwind,
@@ -316,13 +322,13 @@ e il progetto aderisce al [Semantic Versioning](https://semver.org/lang/it/).
 
 - Rimossa dipendenza `tailwind-merge` non utilizzata
 
-[Unreleased]: https://github.com/fubit-dev/astro-ssg-template/compare/v2.0.3...HEAD
-[2.0.3]: https://github.com/fubit-dev/astro-ssg-template/compare/v2.0.2...v2.0.3
-[2.0.2]: https://github.com/fubit-dev/astro-ssg-template/compare/v2.0.1...v2.0.2
-[2.0.1]: https://github.com/fubit-dev/astro-ssg-template/compare/v2.0.0...v2.0.1
-[2.0.0]: https://github.com/fubit-dev/astro-ssg-template/compare/v1.1.1...v2.0.0
-[1.1.1]: https://github.com/fubit-dev/astro-ssg-template/compare/v1.1.0...v1.1.1
-[1.1.0]: https://github.com/fubit-dev/astro-ssg-template/compare/v1.0.2...v1.1.0
-[1.0.2]: https://github.com/fubit-dev/astro-ssg-template/compare/v1.0.1...v1.0.2
-[1.0.1]: https://github.com/fubit-dev/astro-ssg-template/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/fubit-dev/astro-ssg-template/releases/tag/v1.0.0
+[Unreleased]: https://github.com/antoniofuscaldo/astro-ssg-template/compare/v2.0.3...HEAD
+[2.0.3]: https://github.com/antoniofuscaldo/astro-ssg-template/compare/v2.0.2...v2.0.3
+[2.0.2]: https://github.com/antoniofuscaldo/astro-ssg-template/compare/v2.0.1...v2.0.2
+[2.0.1]: https://github.com/antoniofuscaldo/astro-ssg-template/compare/v2.0.0...v2.0.1
+[2.0.0]: https://github.com/antoniofuscaldo/astro-ssg-template/compare/v1.1.1...v2.0.0
+[1.1.1]: https://github.com/antoniofuscaldo/astro-ssg-template/compare/v1.1.0...v1.1.1
+[1.1.0]: https://github.com/antoniofuscaldo/astro-ssg-template/compare/v1.0.2...v1.1.0
+[1.0.2]: https://github.com/antoniofuscaldo/astro-ssg-template/compare/v1.0.1...v1.0.2
+[1.0.1]: https://github.com/antoniofuscaldo/astro-ssg-template/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/antoniofuscaldo/astro-ssg-template/releases/tag/v1.0.0

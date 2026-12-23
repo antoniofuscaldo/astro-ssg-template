@@ -7,7 +7,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Latest-v3.1.0-green?style=flat&labelColor=blue" height="25" alt="latest version"  />
-  <img src="https://img.shields.io/badge/License-Apache--2.0-green?style=flat&labelColor=grey" height="25" alt="license"  />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat&labelColor=grey" height="25" alt="license"  />
   <img src="https://img.shields.io/badge/pnpm-%3E12.x-orange?style=flat&logo=pnpm&color=orange" height="25" alt="pnpm logo"  />
   <img src="https://img.shields.io/badge/node-%3E%3D26.15.1_%26%26_%3C27-green?style=flat&logo=node.js&color=green" height="25" alt="node.js logo"  />
 </div>
@@ -58,7 +58,7 @@ _Stack completo e relativa documentazione in: [docs/STACK.md](docs/STACK.md)._
 Clona la repository
 
 ```bash
-    git clone https://github.com/fubit-dev/astro-ssg-template.git
+    git clone https://github.com/antoniofuscaldo/astro-ssg-template.git
 ```
 
 Spostati nella cartella del progetto
@@ -127,7 +127,7 @@ Consulta i file [CONTRIBUTING.md](CONTRIBUTING.md) e [CODE_OF_CONDUCT.md](CODE_O
 
 ## Licenza
 
-**&copy;2027 Antonio Fuscaldo | [APACHE-2.0](https://choosealicense.com/licenses/apache-2.0/)**
+**&copy;2027 Antonio Fuscaldo | [MIT](https://choosealicense.com/licenses/mit/)**
 
 _Consulta il file [LICENSE](LICENSE)._
 
@@ -135,7 +135,7 @@ _Consulta il file [LICENSE](LICENSE)._
 
 ## Supporto
 
-Apri un ticket nella sezione [ISSUES](https://github.com/fubit-dev/astro-ssg-template/issues).
+Apri un ticket nella sezione [ISSUES](https://github.com/antoniofuscaldo/astro-ssg-template/issues).
 
 ---
 

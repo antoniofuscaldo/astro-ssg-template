@@ -11,7 +11,7 @@ Usare Node.js 26.15.1 da `.nvmrc` e pnpm 12.30.1 da `packageManager` in
 Con fnm e la versione pnpm richiesta già disponibili:
 
 ```bash
-git clone https://github.com/fubit-dev/astro-ssg-template.git
+git clone https://github.com/antoniofuscaldo/astro-ssg-template.git
 cd astro-ssg-template
 fnm install
 fnm use

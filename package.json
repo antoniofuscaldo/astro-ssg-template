@@ -1,6 +1,6 @@
 {
   "name": "astro-ssg-template",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "private": true,
   "description": "Template per la creazione di siti statici con Astro",
   "license": "Apache-2.0",
