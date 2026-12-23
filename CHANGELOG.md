@@ -12,6 +12,7 @@ e il progetto aderisce al [Semantic Versioning](https://semver.org/lang/it/).
 ### Changed
 
 - Aggiornato [License](./LICENSE) a MIT.
+- Corretti il badge della versione e l’anno del copyright nel README.
 
 ### Added
 
