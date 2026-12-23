@@ -3,7 +3,7 @@
   "version": "3.2.0",
   "private": true,
   "description": "Template per la creazione di siti statici con Astro",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=26.15.1 <27.0.0",
